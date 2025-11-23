@@ -1,7 +1,7 @@
 # MotoSpec AI
 
 ## Demo Video  
-[![MotoSpec AI Demo](https://www.youtube.com/watch?v=VIDEO_ID)
+[![MotoSpec AI Demo](https://github.com/Tharunes/MotoSpec-AI/blob/main/Moto_SpecAI_Demo.mp4)
 
 
 
